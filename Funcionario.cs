@@ -10,7 +10,7 @@ namespace Atividade_OO
     {
         public string Cargo { get; set; } = cargo;
 
-        public void Exibir()
+        public void ExibirFuncionario()
         {
             Console.WriteLine($"Nome: {Nome}, Idade: {Idade}, Cargo: {Cargo}.");
         }

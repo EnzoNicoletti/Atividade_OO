@@ -13,7 +13,7 @@ namespace Atividade_OO
 
         public void Envelhecer(int anos)
         {
-            if (anos > 0)
+            if (anos >= 0)
             {
                 Idade += anos;
                 Console.WriteLine($"{Nome} envelheceu {anos} anos e agora tem {Idade} anos.");

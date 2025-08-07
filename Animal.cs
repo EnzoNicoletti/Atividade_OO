@@ -15,7 +15,7 @@ namespace Atividade_OO
             Console.WriteLine($"O animal da espécie {Especie} está emitindo um som.");
         }
 
-        public void Exibir()
+        public virtual void Exibir()
         {
             Console.WriteLine($"Espécie: {Especie}");
         }

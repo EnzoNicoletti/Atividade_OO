@@ -114,11 +114,11 @@ internal class Program
             Estoque = 7,
         };
 
-        Console.WriteLine($"\nCodigo: {produto1.Codigo} | Nome: {produto1.Nome} | Preço: {produto1.Preco} | Estoque: {produto1.Estoque} | Total em estoque: R${produto1.ValorEstoque():0.00}");
+        Console.WriteLine($"\nCodigo: {produto1.Codigo} | Nome: {produto1.Nome} | Preço: {produto1.Preco} | Estoque: {produto1.Estoque} | Valor em estoque: R${produto1.ValorEstoque():0.00}");
 
-        Console.WriteLine($"\nCodigo: {produto2.Codigo} | Nome: {produto2.Nome} | Preço: {produto2.Preco} | Estoque: {produto2.Estoque} | Total em estoque: R${produto2.ValorEstoque():0.00}");
+        Console.WriteLine($"\nCodigo: {produto2.Codigo} | Nome: {produto2.Nome} | Preço: {produto2.Preco} | Estoque: {produto2.Estoque} | Valor em estoque: R${produto2.ValorEstoque():0.00}");
 
-        Console.WriteLine($"\nCodigo: {produto3.Codigo} | Nome: {produto3.Nome} | Preço: {produto3.Preco} | Estoque: {produto3.Estoque} | Total em estoque: R${produto3.ValorEstoque():0.00}");
+        Console.WriteLine($"\nCodigo: {produto3.Codigo} | Nome: {produto3.Nome} | Preço: {produto3.Preco} | Estoque: {produto3.Estoque} | Valor em estoque: R${produto3.ValorEstoque():0.00}");
         Console.WriteLine("\n-------------------------------------------------------------------------------------");
 
 
@@ -157,9 +157,9 @@ internal class Program
         var f2 = new Funcionario("Rosa Lopes", 35, "Enfermeira");
         var f3 = new Funcionario("matheus Silva", 30, "Professor");
 
-        f1.Exibir();
-        f2.Exibir();
-        f3.Exibir();
+        f1.ExibirFuncionario();
+        f2.ExibirFuncionario();
+        f3.ExibirFuncionario();
 
         f1.Envelhecer(5);
         f2.Envelhecer(4);

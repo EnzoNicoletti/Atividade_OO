@@ -9,6 +9,10 @@ namespace Atividade_OO
     public class Porco() : Animal("Porco")
     {
         public string? Nome { get; set; }
+        public override void Exibir()
+        {
+            Console.WriteLine($"Nome: {Nome} | Espécie: {Especie}");
+        }
         public override void EmitirSom()
         {
             Console.WriteLine($"{Nome} está grunhindo!");
